@@ -595,5 +595,6 @@ mod tests {
         .unwrap();
         wait_for(&mut lsp, &java, &|c| !c.iter().any(|c| c == "java:S106"));
         child.kill().unwrap();
+        child.wait().unwrap();
     }
 }
