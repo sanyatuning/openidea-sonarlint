@@ -1,0 +1,16 @@
+id = "sonarlint"
+name = "SonarLint"
+version = "0.1.0"
+description = "SonarQube for IDE (SonarLint) analysis of Java, JavaScript, TypeScript, Python, PHP, Go, HTML, CSS, XML, IaC and secrets: issues in the editor and the Problems view when files are opened or saved."
+categories = ["linters"]
+engines.openidea = "^1.3"
+wasm = "dist/plugin.wasm"
+activation = ["on-event:file-opened", "on-event:file-saved", "on-command:*"]
+
+[capabilities]
+required = ["project.read", "events", "process:sonarlint-ls"]
+
+[[contributes.commands]]
+id = "analyze"
+title = "SonarLint: Analyze Current File"
+category = "SonarLint"
