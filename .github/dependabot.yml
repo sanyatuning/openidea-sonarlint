@@ -3,6 +3,8 @@ updates:
   - package-ecosystem: cargo
     directory: /
     schedule: { interval: weekly }
+    ignore:
+      - dependency-name: openidea-plugin
     groups:
       cargo: { patterns: ["*"] }
   - package-ecosystem: github-actions
