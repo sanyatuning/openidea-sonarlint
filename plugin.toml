@@ -1,5 +1,7 @@
-id = "sonarlint"
+id = "sanyatuning.sonarlint"
 name = "SonarLint"
+license = "MIT"
+homepage = "https://github.com/sanyatuning/openidea-sonarlint"
 version = "0.1.0"
 description = "SonarQube for IDE (SonarLint) analysis of Java, JavaScript, TypeScript, Python, PHP, Go, HTML, CSS, XML, IaC and secrets: issues in the editor and the Problems view when files are opened or saved."
 categories = ["linters"]

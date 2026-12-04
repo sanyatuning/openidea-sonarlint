@@ -4,7 +4,17 @@ Runs SonarLint's language server (the one inside SonarQube for VS Code) and show
 Problems view when a file is opened or saved. Java, JavaScript/TypeScript, Python, PHP, Go, HTML, CSS, XML, shell,
 Terraform/YAML/JSON/Docker (IaC) and secrets. Standalone mode with SonarLint's default rules, telemetry off.
 
+## Capabilities
+
+- `process:sonarlint-ls` (high risk): starts the `sonarlint-ls` launcher, SonarLint's language server, and talks LSP
+  to it over stdio. All analysis happens in that process; the plugin has no network access.
+- `project.read`: reads the opened or saved file to send its text to the server, and publishes the issues.
+- `events`: analyzes files when they are opened or saved.
+
 ## Install
+
+From the marketplace (Settings › Plugins › Available › SonarLint), or from source as below. Either way, install the
+server first.
 
 ```sh
 ./install-sonarlint-ls.sh                  # downloads the VSIX (bundled JRE) from open-vsx.org, writes ~/.local/bin/sonarlint-ls
